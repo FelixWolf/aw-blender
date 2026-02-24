@@ -1,0 +1,353 @@
+
+AT_ALLOW_THREE_AXIS_OBJECT_ROTATION = 0
+AT_ALLOW_AVATAR_COLLISION = 1
+AT_ALLOW_CITIZEN_WHISPERS = 2
+AT_ALLOW_FLYING = 3
+AT_ALLOW_OBJECT_SELECTION = 4
+AT_ALLOW_PASSTHRU = 5
+AT_ALLOW_LOCAL_TELEPORTS = 6
+AT_ALLOW_TOURIST_BUILDING = 7
+AT_ALLOW_TOURIST_WHISPERS = 8
+AT_ALWAYS_SHOW_NAMES = 9
+AT_LIGHTING_AMIBNENT_BLUE = 10
+AT_LIGHTING_AMBIENT_GREEN = 11
+AT_LIGHTING_AMBIENT_RED = 12
+AT_AVATAR_UPDATE_RATE = 13
+AT_BACKDROP = 14
+AT_PHYSICS_UNDERWATER_GRAVITY = 18
+AT_CELL_LIMIT = 19
+AT_CLOUD_LAYER_1_MASK = 20
+AT_CLOUD_LAYER_1_OPACITY = 21
+AT_CLOUD_LAYER_1_SPEED_X = 22
+AT_CLOUD_LAYER_1_SPEED_Y = 23
+AT_CLOUD_LAYER_1_TEXTURE = 24
+AT_CLOUD_LAYER_1_TILE = 25
+AT_CLOUD_LAYER_2_MASK = 26
+AT_CLOUD_LAYER_2_OPACITY = 27
+AT_CLOUD_LAYER_2_SPEED_X = 28
+AT_CLOUD_LAYER_2_SPEED_Y = 29
+AT_CLOUD_LAYER_2_TEXTURE = 30
+AT_CLOUD_LAYER_2_TILE = 31
+AT_CLOUD_LAYER_3_MASK = 32
+AT_CLOUD_LAYER_3_OPACITY = 33
+AT_CLOUD_LAYER_3_SPEED_X = 34
+AT_CLOUD_LAYER_3_SPEED_Y = 35
+AT_CLOUD_LAYER_3_TEXTURE = 36
+AT_CLOUD_LAYER_3_TILE = 37
+AT_DISABLE_AVATAR_LIST = 39
+AT_HIDE_CHAT = 40
+AT_DISABLE_CREATE_URL = 41
+AT_ENABLE_BROWSER_REFERRER = 44
+AT_ENABLE_TERRAIN = 45
+AT_ENTRY_POINT = 47
+AT_LIGHTING_FOG_COLOR_BLUE = 49
+AT_LIGHTING_ENABLE_FOG = 50
+AT_LIGHTING_FOG_COLOR_GREEN = 51
+AT_LIGHTING_FOG_MAX = 52
+AT_LIGHTING_FOG_MIN = 53
+AT_LIGHTING_FOG_COLOR_RED = 54
+AT_PHYSICS_GRAVITY = 55
+AT_GROUND_OBJECT = 56
+AT_HOME_PAGE = 57
+AT_SEARCH_KEYWORDS = 58
+AT_LIGHTING_DIRECTIONAL_LIGHT_BLUE = 59
+AT_LIGHT_TEXTURE_GLOW = 60
+AT_DRAW_LIGHT_SOURCE_IN_FRONT = 61
+AT_LIGHT_SOURCE_SIZE = 62
+AT_LIGHTING_DIRECTIONAL_LIGHT_GREEN = 63
+AT_LIGHT_SOURCE_MASK = 64
+AT_LIGHTING_DIRECTIONAL_LIGHT_RED = 65
+AT_LIGHT_SOURCE_TEXTURE = 66
+AT_LIGHTING_POSITION_X = 67
+AT_LIGHTING_POSITION_Y = 68
+AT_LIGHTING_POSITION_Z = 69
+AT_MAX_LIGHT_RADIUS = 70
+AT_MINIMUM_VISIBILITY = 72
+AT_OBJECT_PASSWORD = 74
+AT_OBJECT_PATH = 76
+AT_OBJECT_REFRESH = 77
+AT_WORLD_RATING = 79
+AT_GROUND_OBJECT_REPEATS = 80
+AT_RESTRICTED_RADIUS = 81
+AT_SKYBOX = 83
+AT_SKY_BOTTOM_COLOR_BLUE = 84
+AT_SKY_BOTTOM_COLOR_GREEN = 85
+AT_SKY_BOTTOM_COLOR_RED = 86
+AT_SKY_EAST_COLOR_BLUE = 87
+AT_SKY_EAST_COLOR_GREEN = 88
+AT_SKY_EAST_COLOR_RED = 89
+AT_SKY_NORTH_COLOR_BLUE = 90
+AT_SKY_NORTH_COLOR_GREEN = 91
+AT_SKY_NORTH_COLOR_RED = 92
+AT_SKY_SOUTH_COLOR_BLUE = 93
+AT_SKY_SOUTH_COLOR_GREEN = 94
+AT_SKY_SOUTH_COLOR_RED = 95
+AT_SKY_TOP_COLOR_BLUE = 96
+AT_SKY_TOP_COLOR_GREEN = 97
+AT_SKY_TOP_COLOR_RED = 98
+AT_SKY_WEST_COLOR_BLUE = 99
+AT_SKY_WEST_COLOR_GREEN = 100
+AT_SKY_WEST_COLOR_RED = 101
+AT_FOOTSTEP = 102
+AT_ENTER_WATER = 103
+AT_EXIT_WATER = 104
+AT_TERRAIN_SURFACE_AMBIENT = 108
+AT_TERRAIN_SURFACE_DIFFUSE = 109
+AT_TERRAIN_ELEVATION_OFFSET = 110
+AT_TITLE = 112
+AT_COLOR_WATER_BLUE = 114
+AT_WATER_BOTTOM_MASK = 115
+AT_WATER_BOTTOM_TEXTURE = 116
+AT_WATER_ENABLE = 117
+AT_WATER_COLOR_GREEN = 118
+AT_WATER_LEVEL = 119
+AT_WATER_TOP_MASK = 120
+AT_WATER_OPACITY = 121
+AT_WATER_COLOR_RED = 122
+AT_WATER_MOVEMENT_SPEED = 123
+AT_WATER_SURFACE_MOVEMENT = 124
+AT_WATER_TOP_TEXTURE = 125
+AT_WATER_SHOW_UNDER_TERRAIN = 126
+AT_UNDERWATER_VIEW_DISTANCE = 127
+AT_WATER_WAVE_MOVEMENT = 128
+AT_WELCOME_MESSAGE = 129
+AT_DISABLE_MULTIPLE_MEDIA = 130
+AT_GLOBAL_AMBIENT_SOUND = 131
+AT_BOTMENU_URL = 132
+AT_ENABLE_SEND_BUMP_EVENT = 133
+AT_ENABLE_GLOBAL_EVENTS = 134
+AT_WORLD_CAV_FLAGS = 135
+AT_PERSONAL_AV_ENABLED = 136
+AT_PHYSICS_FRICTION = 137
+AT_PHYSICS_UNDERWATER_FRICTION = 138
+AT_PHYSICS_SLOPE_SLIDING = 139
+AT_PHYSICS_SLOPE_SLIDE_MIN_ANGLE = 140
+AT_PHYSICS_SLOPE_SLIDE_MAX_ANGLE = 141
+AT_LIGHTING_FOG_TINTING = 142
+AT_USE_LIGHT_SOUCE_ALTERNATE_COLOR = 143
+AT_LIGHT_SOURCE_ALTERNATE_COLOR = 144
+AT_CHAT_DISABLE_URL_CLICKS = 145
+AT_EMPTY_MOVER_RESET_TIMEOUT = 146
+AT_UNUSED_MOVER_RESET_TIMEOUT = 147
+AT_DISABLE_SHADOWS = 149
+AT_ENABLE_CAMERA_COLLISION = 150
+AW_SPECIAL_COMMANDS = 151
+AT_CAV_OBJECT_PATH = 152
+AT_CAV_OBJECT_PASSWORD = 153
+AT_CAV_OBJECT_REFRESH = 154
+AT_VOIP_GLOBAL_CONFERENCE_MODE = 156
+AT_VOIP_GLOBAL_MODERATED_MODE = 157
+AT_CAMERA_ZOOM = 158
+AT_WAIT_LIMIT = 159
+
+ATTypes = {
+    AT_ALLOW_THREE_AXIS_OBJECT_ROTATION: bool,
+    AT_ALLOW_AVATAR_COLLISION: bool,
+    AT_ALLOW_CITIZEN_WHISPERS: bool,
+    AT_ALLOW_FLYING: bool,
+    AT_ALLOW_OBJECT_SELECTION: bool,
+    AT_ALLOW_PASSTHRU: bool,
+    AT_ALLOW_LOCAL_TELEPORTS: bool,
+    AT_ALLOW_TOURIST_BUILDING: bool,
+    AT_ALLOW_TOURIST_WHISPERS: bool,
+    AT_ALWAYS_SHOW_NAMES: bool,
+    AT_LIGHTING_AMIBNENT_BLUE: int,
+    AT_LIGHTING_AMBIENT_GREEN: int,
+    AT_LIGHTING_AMBIENT_RED: int,
+    AT_AVATAR_UPDATE_RATE: int,
+    AT_BACKDROP: str,
+    AT_PHYSICS_UNDERWATER_GRAVITY: float,
+    AT_CELL_LIMIT: int,
+    AT_CLOUD_LAYER_1_MASK: str,
+    AT_CLOUD_LAYER_1_OPACITY: int,
+    AT_CLOUD_LAYER_1_SPEED_X: float,
+    AT_CLOUD_LAYER_1_SPEED_Y: float,
+    AT_CLOUD_LAYER_1_TEXTURE: str,
+    AT_CLOUD_LAYER_1_TILE: float,
+    AT_CLOUD_LAYER_2_MASK: str,
+    AT_CLOUD_LAYER_2_OPACITY: int,
+    AT_CLOUD_LAYER_2_SPEED_X: float,
+    AT_CLOUD_LAYER_2_SPEED_Y: float,
+    AT_CLOUD_LAYER_2_TEXTURE: str,
+    AT_CLOUD_LAYER_2_TILE: float,
+    AT_CLOUD_LAYER_3_MASK: str,
+    AT_CLOUD_LAYER_3_OPACITY: int,
+    AT_CLOUD_LAYER_3_SPEED_X: float,
+    AT_CLOUD_LAYER_3_SPEED_Y: float,
+    AT_CLOUD_LAYER_3_TEXTURE: str,
+    AT_CLOUD_LAYER_3_TILE: float,
+    AT_DISABLE_AVATAR_LIST: bool,
+    AT_HIDE_CHAT: bool,
+    AT_DISABLE_CREATE_URL: bool,
+    AT_ENABLE_BROWSER_REFERRER: bool,
+    AT_ENABLE_TERRAIN: bool,
+    AT_ENTRY_POINT: str,
+    AT_LIGHTING_FOG_COLOR_BLUE: int,
+    AT_LIGHTING_ENABLE_FOG: bool,
+    AT_LIGHTING_FOG_COLOR_GREEN: int,
+    AT_LIGHTING_FOG_MAX: int,
+    AT_LIGHTING_FOG_MIN: int,
+    AT_LIGHTING_FOG_COLOR_RED: int,
+    AT_PHYSICS_GRAVITY: float,
+    AT_GROUND_OBJECT: str,
+    AT_HOME_PAGE: str,
+    AT_SEARCH_KEYWORDS: str,
+    AT_LIGHTING_DIRECTIONAL_LIGHT_BLUE: int,
+    AT_LIGHT_TEXTURE_GLOW: bool,
+    AT_DRAW_LIGHT_SOURCE_IN_FRONT: bool,
+    AT_LIGHT_SOURCE_SIZE: int,
+    AT_LIGHTING_DIRECTIONAL_LIGHT_GREEN: int,
+    AT_LIGHT_SOURCE_MASK: str,
+    AT_LIGHTING_DIRECTIONAL_LIGHT_RED: int,
+    AT_LIGHT_SOURCE_TEXTURE: str,
+    AT_LIGHTING_POSITION_X: float,
+    AT_LIGHTING_POSITION_Y: float,
+    AT_LIGHTING_POSITION_Z: float,
+    AT_MAX_LIGHT_RADIUS: int,
+    AT_MINIMUM_VISIBILITY: int,
+    AT_OBJECT_PASSWORD: str,
+    AT_OBJECT_PATH: str,
+    AT_OBJECT_REFRESH: int,
+    AT_WORLD_RATING: int,
+    AT_GROUND_OBJECT_REPEATS: bool,
+    AT_RESTRICTED_RADIUS: int,
+    AT_SKYBOX: str,
+    AT_SKY_BOTTOM_COLOR_BLUE: int,
+    AT_SKY_BOTTOM_COLOR_GREEN: int,
+    AT_SKY_BOTTOM_COLOR_RED: int,
+    AT_SKY_EAST_COLOR_BLUE: int,
+    AT_SKY_EAST_COLOR_GREEN: int,
+    AT_SKY_EAST_COLOR_RED: int,
+    AT_SKY_NORTH_COLOR_BLUE: int,
+    AT_SKY_NORTH_COLOR_GREEN: int,
+    AT_SKY_NORTH_COLOR_RED: int,
+    AT_SKY_SOUTH_COLOR_BLUE: int,
+    AT_SKY_SOUTH_COLOR_GREEN: int,
+    AT_SKY_SOUTH_COLOR_RED: int,
+    AT_SKY_TOP_COLOR_BLUE: int,
+    AT_SKY_TOP_COLOR_GREEN: int,
+    AT_SKY_TOP_COLOR_RED: int,
+    AT_SKY_WEST_COLOR_BLUE: int,
+    AT_SKY_WEST_COLOR_GREEN: int,
+    AT_SKY_WEST_COLOR_RED: int,
+    AT_FOOTSTEP: str,
+    AT_ENTER_WATER: str,
+    AT_EXIT_WATER: str,
+    AT_TERRAIN_SURFACE_AMBIENT: float,
+    AT_TERRAIN_SURFACE_DIFFUSE: float,
+    AT_TERRAIN_ELEVATION_OFFSET: float,
+    AT_TITLE: str,
+    AT_COLOR_WATER_BLUE: int,
+    AT_WATER_BOTTOM_MASK: str,
+    AT_WATER_BOTTOM_TEXTURE: str,
+    AT_WATER_ENABLE: bool,
+    AT_WATER_COLOR_GREEN: int,
+    AT_WATER_LEVEL: float,
+    AT_WATER_TOP_MASK: str,
+    AT_WATER_OPACITY: int,
+    AT_WATER_COLOR_RED: int,
+    AT_WATER_MOVEMENT_SPEED: float,
+    AT_WATER_SURFACE_MOVEMENT: float,
+    AT_WATER_TOP_TEXTURE: str,
+    AT_WATER_SHOW_UNDER_TERRAIN: bool,
+    AT_UNDERWATER_VIEW_DISTANCE: int,
+    AT_WATER_WAVE_MOVEMENT: float,
+    AT_WELCOME_MESSAGE: str,
+    AT_DISABLE_MULTIPLE_MEDIA: bool,
+    AT_GLOBAL_AMBIENT_SOUND: str,
+    AT_BOTMENU_URL: str,
+    AT_ENABLE_SEND_BUMP_EVENT: bool,
+    AT_ENABLE_GLOBAL_EVENTS: bool,
+    AT_WORLD_CAV_FLAGS: int,
+    AT_PERSONAL_AV_ENABLED: bool,
+    AT_PHYSICS_FRICTION: float,
+    AT_PHYSICS_UNDERWATER_FRICTION: float,
+    AT_PHYSICS_SLOPE_SLIDING: bool,
+    AT_PHYSICS_SLOPE_SLIDE_MIN_ANGLE: float,
+    AT_PHYSICS_SLOPE_SLIDE_MAX_ANGLE: float,
+    AT_LIGHTING_FOG_TINTING: bool,
+    AT_USE_LIGHT_SOUCE_ALTERNATE_COLOR: bool,
+    AT_LIGHT_SOURCE_ALTERNATE_COLOR: int,
+    AT_CHAT_DISABLE_URL_CLICKS: bool,
+    AT_EMPTY_MOVER_RESET_TIMEOUT: int,
+    AT_UNUSED_MOVER_RESET_TIMEOUT: int,
+    AT_DISABLE_SHADOWS: bool,
+    AT_ENABLE_CAMERA_COLLISION: bool,
+    AW_SPECIAL_COMMANDS: str,
+    AT_CAV_OBJECT_PATH: str,
+    AT_CAV_OBJECT_PASSWORD: str,
+    AT_CAV_OBJECT_REFRESH: int,
+    AT_VOIP_GLOBAL_CONFERENCE_MODE: bool,
+    AT_VOIP_GLOBAL_MODERATED_MODE: bool,
+    AT_CAMERA_ZOOM: float,
+    AT_WAIT_LIMIT: int
+}
+
+
+class AWAttributes:
+    def __init__(self):
+        self.attributes = {}
+
+    @classmethod
+    def fromAtdump(cls, cellData):
+        lines = None
+        if type(cellData) == list:
+            lines = cellData
+        
+        elif type(cellData) == str:
+            with open(cellData, 'r') as f:
+                lines = f.readlines()
+        
+        elif hasattr(cellData, 'readlines'):
+            lines = cellData.readlines()
+        
+        # Check first line for atdump version
+        if not lines or not lines[0].strip().startswith("atdump version "):
+            raise ValueError("Invalid atdump data: first line must be 'atdump version X'")
+        
+        # Extract version number and validate
+        version = int(lines[0].strip().split()[-1])
+
+        self = cls()
+        for i, line in enumerate(lines[1:], start=2):
+            line = line.strip()
+            if not line:
+                continue
+            
+            parts = line.split(maxsplit=2)
+            if len(parts) == 1:
+                parts.append("")
+            
+            try:
+                attr_id = int(parts[0])
+                attr_type = ATTypes.get(attr_id)
+                if not attr_type:
+                    attr_type = str  # Default to string if unknown ID
+                
+                if attr_type == bool:
+                    if parts[1] == "N" or parts[1] == "":
+                        value = False
+                    elif parts[1] == "Y":
+                        value = True
+                    else:
+                        raise ValueError(f"Line {i}: invalid boolean value '{parts[1]}' for ID {attr_id}")
+                elif attr_type == int:
+                    value = int(parts[1])
+                elif attr_type == float:
+                    value = float(parts[1])
+                elif attr_type == str:
+                    value = parts[1].decode('utf-8') if isinstance(parts[1], bytes) else parts[1]
+                else:
+                    raise ValueError(f"Line {i}: unsupported attribute type for ID {attr_id}")
+            
+            except ValueError as e:
+                raise ValueError(f"Line {i} attribute {attr_id}: invalid attribute value - {e}")
+            
+            self.attributes[attr_id] = value
+        return self
+
+if __name__ == "__main__":
+    # Example usage
+    attributes = AWAttributes.fromAtdump("atdump.txt")
+    for i, (attr_id, value) in enumerate(attributes.attributes.items()):
+        print(f"Property ID: {i}, Name: {attr_id}, Value: {value}")
